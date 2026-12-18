@@ -1,6 +1,6 @@
 # mp-new
 
-Repo Manajemen Proyek — mukti.
+Repo Manajemen Proyek.
 
 ## Struktur
 - `lkm/`       → soal/instruksi LKM dari dosen (hanya dibaca)
