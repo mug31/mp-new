@@ -1,0 +1,463 @@
+[    6.0 ->    45.5] Terima kasih telah menonton.
+[   45.6 ->    86.1] Terima kasih telah menonton.
+[   86.1 ->   199.4] Terima kasih telah menonton.
+[  199.4 ->   207.1] Hasil akhirnya berupa jadi dataset Pak untuk dimasukin ke ML-nya.
+[  208.1 ->   215.1] Kan ini kan apa namanya nih, diiterasikan itu supaya untuk membedakan sebelum iterasi dan juga setelah iterasi.
+[  226.6 ->   236.0] Judulnya prediksi probabilitas keterlambatan proyek multi sumber daya terbatas.
+[  236.8 ->   238.2] Nah, ini kan gitu ya.
+[  239.1 ->   242.1] Tuh, nah baseline-nya apa sekarang?
+[  243.1 ->   244.6] Baseline-nya ada jadwal dong?
+[  244.9 ->   245.6] Iya Pak, jadwal.
+[  245.8 ->   249.2] Oh, jadwalnya sudah disimulasi kan, ya kan?
+[  249.3 ->   249.5] Iya.
+[  250.0 ->   252.3] Tuh, 100 kali kan gitu.
+[  253.3 ->   256.6] Nah, sekarang baseline-nya itu hasilnya gimana?
+[  258.0 ->   263.5] Yang belum ada intervensi di dalamnya itu apa hasilnya gimana?
+[  263.5 ->   268.2] Hasil dari iterasi.
+[  268.5 ->   269.2] Iterasinya?
+[  269.6 ->   273.2] Nah, ini dari 100 kali iterasi itu loh gimana? Hasilnya apa?
+[  274.2 ->   278.8] Kalau disitu adalah keterlambatan, apa yang terlambat, kan gitu.
+[  279.9 ->   288.0] Nah, lalu kemudian berapa persen yang terlambat, kemudian tingkat keterlambatannya secara baseline.
+[  288.0 ->   297.5] Ketika baseline itu prosentase atau tingkat keterlambatannya seberapa.
+[  297.5 ->   298.5] Nah, ini.
+[  298.5 ->   301.1] Terlambat sehari kah? Dua hari kah? Gitu kan?
+[  301.8 ->   302.2] Gitu.
+[  303.0 ->   303.6] Kan gitu.
+[  305.8 ->   309.9] Nah, terus kemudian baru nanti ada perlakuan, kan gitu.
+[  310.8 ->   314.1] Ada intervensi disitu, atau lain sekarang ada intervensi.
+[  314.9 ->   318.8] Atau kan keterlambatannya?
+[  318.8 ->   322.3] Nah, ini kita asosikan, berdayanya tetap sama sepenuhnya.
+[  322.3 ->   331.8] Ini liatnya bersubproyeksi, subproyek.
+[  332.6 ->   334.6] Subproyek rekap.
+[  336.6 ->   337.7] Ini.
+[  338.6 ->   340.2] Oh, ini.
+[  341.6 ->   357.9] Jadi ini, Pak, dari subproyek yang F1 itu baseline perharinya 131 hari, dengan iterasikan kita 50.
+[  358.5 ->   362.1] Nah, itu dihasilkan telatnya kurang dari 5 persen.
+[  363.7 ->   365.2] Lalu, aduh.
+[  365.2 ->   366.8] Dari rencana.
+[  367.2 ->   368.4] Dari rencana.
+[  369.8 ->   371.6] Rencananya berapa?
+[  372.1 ->   373.3] Dari jadwal rencana.
+[  374.1 ->   375.0] Itu berapa hari?
+[  375.2 ->   377.2] Penyelesaiannya berapa hari?
+[  377.2 ->   380.2] Ya kan?
+[  380.2 ->   381.2] Gitu.
+[  381.2 ->   385.2] Terus kemudian diiterasi sampai 50 kali, ya kan?
+[  385.2 ->   393.2] Berarti disitu ada hari simulasi, jumlah hari simulasi.
+[  393.2 ->   394.2] Gitu.
+[  394.2 ->   400.2] Nah, berapa jumlah harinya pada setiap simulasi?
+[  400.2 ->   401.2] Berapa?
+[  401.2 ->   402.2] 5.
+[  402.2 ->   403.2] Tuh.
+[  403.2 ->   404.2] Yang tepat waktu berapa?
+[  404.2 ->   405.2] 5.
+[  405.2 ->   406.2] Yang terlambat berapa?
+[  406.2 ->   407.2] 5.
+[  407.2 ->   408.2] Yang terlambat berapa?
+[  408.2 ->   410.2] Terus tingkat keterlambatannya berapa?
+[  410.2 ->   411.2] Kan gitu.
+[  411.2 ->   412.2] Gitu.
+[  412.2 ->   421.9] Sekarang misalkan, ya, subproyek F1 itu.
+[  421.9 ->   426.9] Rencananya itu adalah 110 hari, misalkan.
+[  426.9 ->   432.9] Totalnya itu kalau di 110 hari itu sudah selesai.
+[  432.9 ->   436.9] Terus ketika disimulasikan ternyata.
+[  436.9 ->   437.9] Tuh.
+[  437.9 ->   439.9] Penyelesaiannya adalah berapa?
+[  439.9 ->   440.9] Ada 130 hari.
+[  440.9 ->   441.9] Ada 120.
+[  441.9 ->   442.9] Ada berapa?
+[  442.9 ->   443.9] 115.
+[  443.9 ->   444.9] Gitu ya.
+[  444.9 ->   445.9] Tuh.
+[  445.9 ->   446.9] Kan diulang 50 kali.
+[  446.9 ->   447.9] Hasilnya kan macam-macam disitu.
+[  447.9 ->   448.9] Gitu.
+[  448.9 ->   449.9] Gitu.
+[  449.9 ->   450.9] Gitu.
+[  450.9 ->   451.9] Gitu.
+[  451.9 ->   452.9] Gitu.
+[  452.9 ->   453.9] Gitu.
+[  453.9 ->   454.9] Gitu.
+[  454.9 ->   455.9] Gitu.
+[  455.9 ->   456.9] Gitu.
+[  456.9 ->   457.9] Gitu.
+[  457.9 ->   458.9] Gitu.
+[  458.9 ->   459.9] Gitu.
+[  459.9 ->   460.9] Gitu.
+[  460.9 ->   461.9] Gitu.
+[  461.9 ->   462.9] Gitu.
+[  462.9 ->   463.9] Gitu.
+[  463.9 ->   464.9] Gitu.
+[  464.9 ->   465.9] Gitu.
+[  465.9 ->   466.9] Gitu.
+[  466.9 ->   467.9] Gitu.
+[  467.9 ->   468.9] Gitu.
+[  468.9 ->   469.9] Gitu.
+[  469.9 ->   470.9] Gitu.
+[  470.9 ->   471.9] Gitu.
+[  471.9 ->   472.9] Gitu.
+[  472.9 ->   473.9] Gitu.
+[  473.9 ->   474.9] Gitu.
+[  474.9 ->   477.9] Gitu.
+[  477.9 ->   478.9] Gitu.
+[  478.9 ->   479.9] Gitu.
+[  479.9 ->   480.9] Gitu.
+[  480.9 ->   481.9] Gitu.
+[  481.9 ->   482.9] Gitu.
+[  482.9 ->   483.9] Gitu.
+[  483.9 ->   484.9] Gitu.
+[  484.9 ->   485.9] Gitu.
+[  485.9 ->   486.9] Gitu.
+[  486.9 ->   487.9] Gitu.
+[  487.9 ->   488.9] Gitu.
+[  488.9 ->   489.9] Gitu.
+[  489.9 ->   493.3] Gitu.
+[  493.3 ->   494.3] Gitu.
+[  494.3 ->   495.3] Gitu.
+[  495.3 ->   496.3] Gitu.
+[  496.3 ->   497.3] Gitu.
+[  497.3 ->   498.3] Gitu.
+[  498.3 ->   499.3] Gitu.
+[  499.3 ->   500.3] Gitu.
+[  500.3 ->   502.3] Jangan berpikir-pikir, lho.
+[  502.3 ->   504.3] Ayo.
+[  504.3 ->   506.3] Boleh ya, aku orang yang pakaikan.
+[  506.3 ->   508.3] Aduh.
+[  508.3 ->   510.3] Nyawa, bukan omak.
+[  510.3 ->   512.3] Aduh.
+[  517.7 ->   519.7] Senin.
+[  519.7 ->   521.7] Ya, Senin gak apa-apa.
+[  521.7 ->   523.7] Boleh.
+[  523.7 ->   525.7] Senin sudah normal lagi, sayang.
+[  525.7 ->   527.7] Minggu ini aku sajanya orang normal.
+[  527.7 ->   529.7] Ini sajanya aku orang nerima kalian.
+[  529.7 ->   531.7] Kalian aja, namanya.
+[  555.2 ->   557.2] Ayo, gimana?
+[  557.2 ->   559.2] Apa sih, Rek?
+[  559.2 ->   561.2] Mulang sampai 50 kali.
+[  566.5 ->   568.5] Tentang simulasi-simulasi,
+[  568.5 ->   570.5] aku beberapa kali
+[  570.5 ->   572.5] nonton video ini.
+[  572.5 ->   574.5] Simulasi
+[  574.5 ->   576.5] di sebuah pulau, 100 orang.
+[  576.5 ->   578.5] Tuh, wah.
+[  578.5 ->   580.5] Nanti gimana hasilnya?
+[  580.5 ->   585.1] Simulasikan hari pertama,
+[  585.1 ->   587.1] hari kedua.
+[  587.1 ->   589.1] Itu besok merokok, ya.
+[  589.1 ->   591.1] Aduh.
+[  591.1 ->   593.1] Jadi pingin duri nangis.
+[  593.1 ->   617.4] Nah, terus setelah
+[  617.4 ->   619.4] disimulasikan, jalan
+[  619.4 ->   621.4] sekali simulasi,
+[  621.4 ->   623.4] kelihatan hasilnya.
+[  623.4 ->   625.4] Terus diulang, gitu, sampai 100 kali.
+[  625.4 ->   627.4] Dari 100 kali itu,
+[  627.4 ->   629.4] ternyata, tuh, dengan
+[  629.4 ->   631.3] situasi seperti ini, nanti sekian,
+[  631.3 ->   633.3] persen begini, sekian persen begini,
+[  633.3 ->   635.3] nah, gitu.
+[  635.3 ->   637.3] Lalu, Rek, waktu.
+[  637.3 ->   642.7] Beristirahat.
+[  642.7 ->   644.7] Terus nanti yang
+[  644.7 ->   646.7] sebelahnya, di situasi
+[  646.7 ->   648.7] yang di sebelahnya, di pulau sebelahnya,
+[  648.7 ->   650.7] itu,
+[  650.7 ->   652.7] itu nanti hasilnya dari 100 kali,
+[  652.7 ->   654.7] 100
+[  654.7 ->   656.7] universe, ya.
+[  656.7 ->   658.7] 100 universe,
+[  658.7 ->   660.7] 100 semesta yang
+[  660.7 ->   662.7] 100 semesta yang disimulasikan
+[  662.7 ->   664.7] itu.
+[  664.7 ->   666.7] Sekian persen
+[  666.7 ->   668.7] berhasil begini, sekian persen begini.
+[  668.7 ->   670.7] Intinya menanyakan
+[  670.7 ->   672.7] keterlambatan
+[  676.7 ->   678.7] Jadi, sekali simulasi itu belum
+[  678.7 ->   680.7] belum
+[  680.7 ->   682.7] merepresentasikan
+[  684.7 ->   686.7] generalisasinya.
+[  686.7 ->   688.7] Berarti kan dari
+[  688.7 ->   690.7] iterasinya itu tadi,
+[  690.7 ->   692.7] eh, salah maksudnya
+[  692.7 ->   694.7] simulasi yang hari tadi,
+[  694.7 ->   696.7] jadi keluar, eh,
+[  696.7 ->   698.7] hasilnya, sekian
+[  698.7 ->   700.7] keterlambatannya berapa, terus,
+[  700.7 ->   702.7] begini tanya, Bapak.
+[  702.7 ->   704.7] Nah, acuan utamanya, bapak.
+[  704.7 ->   706.7] Acuan utamanya, kan, apa?
+[  706.7 ->   708.7] Acuan utamanya adalah jadwal.
+[  708.7 ->   710.7] Jadwal itu,
+[  710.7 ->   712.7] dia,
+[  712.7 ->   714.7] patokan utamanya,
+[  714.7 ->   716.7] patokan utama, bahwa dia
+[  716.7 ->   718.7] itu nanti, ya nggak akan
+[  718.7 ->   720.7] terlambat di situ, patokannya.
+[  720.7 ->   722.7] Tuh, terus disimulasi.
+[  722.7 ->   724.7] Simulasi baseline namanya.
+[  724.7 ->   726.7] Tuh, tanpa
+[  726.7 ->   728.7] adanya intervensi.
+[  730.7 ->   732.7] Intervensi itu berarti bagian
+[  732.7 ->   734.7] apanya, Pak? Intervensi itu kan
+[  734.7 ->   736.7] perlakuan. Perlakuan pada
+[  736.7 ->   738.7] pada semestanya dia, gitu.
+[  738.7 ->   740.7] Nah, sekarang
+[  740.7 ->   742.7] perlakuan apa?
+[  742.7 ->   744.7] Nah, misalnya sekarang ada 100 orang,
+[  744.7 ->   746.7] ada kan
+[  746.7 ->   748.7] 100 orang
+[  748.7 ->   750.7] anak SMA,
+[  750.7 ->   752.7] terus ada 100 orang
+[  752.7 ->   754.7] anak SMK. Tuh.
+[  754.7 ->   756.7] Nanti akhirnya gimana?
+[  756.7 ->   758.7] Mereka hidup di pulau,
+[  758.7 ->   760.7] di satu pulau, kemudian dikasih logistik
+[  760.7 ->   762.7] untuk beberapa hari ke depan.
+[  762.7 ->   764.7] Tuh. Terus kemudian
+[  764.7 ->   766.7] dikasih apa macam-macam lah. Ada
+[  766.7 ->   768.7] perbekalan untuk beberapa hari.
+[  768.7 ->   770.7] Tuh. Terus kemudian disimulasikan.
+[  770.7 ->   772.7] Misalnya terus kemudian
+[  772.7 ->   774.7] disimulasikan oleh berapa? 10 tahun.
+[  774.7 ->   776.7] Nah, nanti pada 10 tahun
+[  776.7 ->   778.7] ke depan hasilnya seperti apa?
+[  778.7 ->   780.7] Nah, itu. Tuh.
+[  780.7 ->   782.7] Jadi, kita
+[  782.7 ->   784.7] meneliti
+[  784.7 ->   786.7] perbedaan dari
+[  786.7 ->   788.7] dari
+[  788.7 ->   790.7] anak SMA sama anak SMK.
+[  790.7 ->   792.7] Kalau mereka dilepas di
+[  792.7 ->   794.7] satu pulau untuk
+[  794.7 ->   796.7] hidup di sana, itu gimana hasilnya?
+[  796.7 ->   800.8] Nah, itu juga gitu.
+[  800.8 ->   802.8] Jadi,
+[  802.8 ->   804.8] kalau misalnya
+[  804.8 ->   806.8] satu jadwal itu gimana disimulasikan?
+[  806.8 ->   808.8] Simulasi berapa kali? 50.
+[  808.8 ->   810.8] Pas ini disimulasikan,
+[  810.8 ->   812.8] diiterasikan,
+[  812.8 ->   814.8] lalu ini bersenanya 100 kali.
+[  814.8 ->   816.8] 100 kali supaya enak ya?
+[  816.8 ->   818.8] Tuh. Terus kemudian
+[  818.8 ->   820.8] berapa yang
+[  820.8 ->   822.8] terlambat? Tingkat keterlambatannya
+[  822.8 ->   824.8] berapa?
+[  824.8 ->   826.8] Seberapa parah tingkat keterlambatannya
+[  826.8 ->   828.8] kalau memang itu terlambat?
+[  828.8 ->   830.8] Kan gitu.
+[  830.8 ->   832.8] Tuh. Atau apa?
+[  832.8 ->   834.8] Waktu penyelesaiannya antara berapa
+[  834.8 ->   836.8] hari?
+[  836.8 ->   838.8] Batas bawah berapa? Batas atas berapa?
+[  838.8 ->   840.8] Kan gitu.
+[  840.8 ->   842.8] Yang sering dia ada di mana?
+[  842.8 ->   844.8] Di rempang
+[  844.8 ->   846.8] berapa?
+[  846.8 ->   848.8] Hmm...
+[  848.8 ->   852.8] Gitu.
+[  852.8 ->   879.2] Begitu. Begitu.
+[  879.2 ->   881.2] Begitu.
+[  881.2 ->   884.7] Wah.
+[  884.7 ->   886.7] Eh, tapi belum ada
+[  886.7 ->   888.7] isu itu.
+[  888.7 ->   890.7] Ada.
+[  890.7 ->   892.7] Kalau dari pulau ini,
+[  892.7 ->   894.7] yang beribasan
+[  894.7 ->   896.7] mana tadi? Mana tadi beribasan?
+[  896.7 ->   898.7] Rekap.
+[  898.7 ->   900.7] Rekap. Nah.
+[  900.7 ->   902.7] Seharusnya
+[  902.7 ->   904.7] ini tuh sudah hasilnya.
+[  904.7 ->   906.7] Kalau menurut pahamanku ya, dari bapaknya tuh
+[  906.7 ->   908.7] kan tadi PFN 1.
+[  908.7 ->   910.7] Nah, dengan baseline-nya tadi
+[  910.7 ->   912.7] 131 hari.
+[  912.7 ->   914.7] Nah, iterasi berarti simulasinya
+[  914.7 ->   916.7] 50 kali. Lalu
+[  916.7 ->   918.7] hasilnya, ini sudah hasilnya.
+[  918.7 ->   920.7] Petalat lebih kecil dari 5%.
+[  920.7 ->   922.7] Dan juga galet bakunya, ini sudah
+[  922.7 ->   924.7] hasilnya. Tapi yang di
+[  924.7 ->   926.7] perlakuan-perlakuannya itu, itu yang mana gitu?
+[  926.7 ->   928.7] Hmm...
+[  928.7 ->   930.7] Dan itu yang aku gak tau di tempat ini.
+[  930.7 ->   932.7] Kamu tau dimana?
+[  932.7 ->   938.1] Gak tau. Perlakuan? Ada.
+[  938.1 ->   940.1] Seharusnya ada.
+[  940.1 ->   942.1] Baik, baik, baik.
+[  942.1 ->   951.9] Ini kan, nanti di PFN 1
+[  951.9 ->   953.9] ini perlakuan-nya seperti apa dan
+[  953.9 ->   958.8] bagaimana?
+[  958.8 ->  1076.9] Perintis
+[ 1076.9 ->  1078.9] PFN 100 pewaris hidup 20 tahun.
+[ 1078.9 ->  1082.1] Siapa paling kaya?
+[ 1082.1 ->  1084.1] Pemwaris.
+[ 1086.1 ->  1088.1] Terlihat. Terus kemudian
+[ 1088.1 ->  1090.1] setelah sekali simulasi, ceritanya
+[ 1090.1 ->  1092.1] sudah ketahuan.
+[ 1092.1 ->  1094.1] Nah, terus kemudian
+[ 1094.1 ->  1096.1] diulang 100 kali.
+[ 1096.1 ->  1098.1] Nah, dari 100 kali
+[ 1098.1 ->  1100.1] perulangan,
+[ 1100.1 ->  1102.1] sekian persen perintis menang.
+[ 1102.1 ->  1104.1] Misalkan gitu.
+[ 1104.1 ->  1106.1] Sekian persen pewaris menang.
+[ 1106.1 ->  1108.1] Hahaha. Gitu lho, Rek.
+[ 1108.1 ->  1110.1] Tuh.
+[ 1110.1 ->  1112.1] Gimana lu?
+[ 1112.1 ->  1115.4] Gimana lu?
+[ 1115.4 ->  1117.4] Kalian nontonnya tiktok sih.
+[ 1117.4 ->  1119.4] Tiktok juga ada.
+[ 1119.4 ->  1121.4] Tiktok juga ada.
+[ 1121.4 ->  1123.4] Aku gak tau tiktok.
+[ 1123.4 ->  1143.5] Gimana nih,
+[ 1143.5 ->  1147.4] bilannya kita beli mana?
+[ 1147.4 ->  1149.4] Biar nungkan dulu, biar nanti.
+[ 1149.4 ->  1151.4] Terus gimana?
+[ 1151.4 ->  1153.4] Ya udah, lanjut lagi.
+[ 1158.9 ->  1160.9] Biar ditambah dulu pak, nanti
+[ 1160.9 ->  1162.9] sama saya.
+[ 1162.9 ->  1164.9] Jadi ini sudah simulasikan sampai 50 itu.
+[ 1164.9 ->  1166.9] Tapi, perlakuan per
+[ 1166.9 ->  1168.9] intervencenya belum
+[ 1168.9 ->  1170.9] berbeda-beda gitu. Jadi masih sama semua.
+[ 1170.9 ->  1172.9] Yang baseline dulu.
+[ 1172.9 ->  1174.9] Coba tunjukin ke saya.
+[ 1174.9 ->  1176.9] Baseline.
+[ 1176.9 ->  1178.9] Baseline-nya itu yang perhari itu ya pak?
+[ 1178.9 ->  1180.9] Ya betul. Kata-kata itu sudah takdirkan.
+[ 1180.9 ->  1185.5] Sudah ada jadwal.
+[ 1185.5 ->  1187.5] Terus kemudian baseline itu.
+[ 1187.5 ->  1189.5] Jadwal itu disimulasikan
+[ 1189.5 ->  1191.5] tanpa
+[ 1191.5 ->  1193.5] adanya perlakuan.
+[ 1193.5 ->  1195.5] Lho.
+[ 1195.5 ->  1197.5] Disimulasikan.
+[ 1197.5 ->  1199.5] Disimulasikan berapa kali.
+[ 1199.5 ->  1201.5] Kalau 50 kali,
+[ 1201.5 ->  1203.5] 50 kali.
+[ 1203.5 ->  1205.5] Nah dari 50 kali itu,
+[ 1205.5 ->  1207.5] gimana hasilnya?
+[ 1207.5 ->  1209.5] Yang tepat waktu berapa?
+[ 1209.5 ->  1211.5] Yang molor berapa?
+[ 1211.5 ->  1213.5] Gitu lah.
+[ 1213.5 ->  1215.5] Jadi berapa persen yang tepat waktu,
+[ 1215.5 ->  1217.5] berapa persen yang molor.
+[ 1217.5 ->  1219.5] Terus habis itu,
+[ 1219.5 ->  1221.5] baru kemudian dikasih
+[ 1221.5 ->  1223.5] apa? Dikasih perlakuan.
+[ 1223.5 ->  1225.5] Nah perlakuan itu apa?
+[ 1225.5 ->  1227.5] Lihat lagi di deskripsi
+[ 1227.5 ->  1229.5] penelitian itu.
+[ 1229.5 ->  1231.5] Lihat deskripsi penelitian itu.
+[ 1231.5 ->  1233.5] Begitu.
+[ 1233.5 ->  1235.5] Nah perlakuannya apa?
+[ 1235.5 ->  1237.5] Skenario ekspertimennya gimana?
+[ 1237.5 ->  1239.5] Gitu lho.
+[ 1239.5 ->  1241.5] Berarti kalau sudah
+[ 1241.5 ->  1243.5] jadi hasilnya, ini yang apa?
+[ 1243.5 ->  1245.5] Hasil simulasi, iterasi
+[ 1245.5 ->  1247.5] dan satunya yang sudah berdasarkan
+[ 1247.5 ->  1249.5] perlakuan-perlakuan.
+[ 1249.5 ->  1251.5] Berarti nanti kita bandingkan lagi.
+[ 1251.5 ->  1253.5] Betul. Lalu setelah itu
+[ 1253.5 ->  1255.5] baru di tahap
+[ 1255.5 ->  1257.5] eksperimen bagian akhirnya kita
+[ 1257.5 ->  1259.5] perbandingkan
+[ 1259.5 ->  1261.5] dan memberikan hasil yang mana yang lebih
+[ 1261.5 ->  1263.5] Betul. Itu kan pengaruh.
+[ 1263.5 ->  1265.5] Pengaruh dari apa?
+[ 1265.5 ->  1267.5] Pengaruh dari?
+[ 1271.5 ->  1273.5] Prediksi probabilitas
+[ 1273.5 ->  1275.5] keterlambat.
+[ 1275.5 ->  1277.5] Jadi berapa
+[ 1277.5 ->  1279.5] probabilitas keterlambatannya?
+[ 1279.5 ->  1281.5] Jadi kalau situasinya
+[ 1281.5 ->  1283.5] seperti ini, maka
+[ 1283.5 ->  1285.5] probabilitas keterlambatannya sekian.
+[ 1285.5 ->  1287.5] Kalau situasinya seperti ini,
+[ 1287.5 ->  1289.5] probabilitasnya begini.
+[ 1289.5 ->  1291.5] Nah situasi itu adalah
+[ 1291.5 ->  1293.5] skenario eksperimen.
+[ 1293.5 ->  1295.5] Gitu lho.
+[ 1301.5 ->  1303.5] Saya juga baru
+[ 1303.5 ->  1305.5] ya sekitar semingguan terakhir
+[ 1305.5 ->  1307.5] baru
+[ 1307.5 ->  1309.5] baru ketemu video
+[ 1309.5 ->  1311.5] kayak gini di Youtube.
+[ 1311.5 ->  1313.5] Ya macam gini.
+[ 1313.5 ->  1315.5] 100 perintis vs
+[ 1315.5 ->  1317.5] 100 pelaris hidup
+[ 1317.5 ->  1319.5] 20 tahun.
+[ 1319.5 ->  1321.5] Siapa yang paling kaya?
+[ 1321.5 ->  1323.5] Ya terus tadi itu.
+[ 1323.5 ->  1325.5] 100 anak SMA
+[ 1325.5 ->  1327.5] vs 100 anak SMK.
+[ 1327.5 ->  1329.5] Hidup 20 tahun.
+[ 1329.5 ->  1331.5] Siapa yang survive?
+[ 1331.5 ->  1336.3] Terus apa lagi?
+[ 1336.3 ->  1338.3] Bandingkan antara Gen Z
+[ 1338.3 ->  1340.3] sama
+[ 1340.3 ->  1342.3] Millenial.
+[ 1342.3 ->  1344.3] Nah itu.
+[ 1344.3 ->  1346.3] Kalau Gen Z nanti
+[ 1346.3 ->  1348.3] selama 20 tahun gimana?
+[ 1348.3 ->  1350.3] Kota yang paling berkembang
+[ 1350.3 ->  1352.3] yang mana?
+[ 1352.3 ->  1356.2] Mereka suruh bangun kota disitu.
+[ 1356.2 ->  1358.2] Anak prabuka sama
+[ 1360.2 ->  1362.2] tentara sama gamer.
+[ 1362.2 ->  1364.2] Tuh.
+[ 1364.2 ->  1366.2] Disuruh ngadepin zombie.
+[ 1366.2 ->  1368.2] Mana yang lebih menang? Tentara lah.
+[ 1370.2 ->  1372.2] Tentara sama gamer
+[ 1372.2 ->  1374.2] suruh ngadepin zombie. Siapa yang paling survive?
+[ 1374.2 ->  1376.2] Tentara.
+[ 1376.2 ->  1378.2] Belum tentu.
+[ 1378.2 ->  1383.1] Tentara memang punya fisik
+[ 1383.1 ->  1385.1] yang kuat. Tapi mereka ribut.
+[ 1385.1 ->  1387.1] Mereka dibuat
+[ 1387.1 ->  1389.1] berisik gitu loh.
+[ 1389.1 ->  1394.1] Cara kerjanya itu.
+[ 1394.1 ->  1396.1] Nah itu.
+[ 1396.1 ->  1398.1] Tapi kalau gamer mereka buat senyap.
+[ 1398.1 ->  1400.1] Tapi tentara
+[ 1400.1 ->  1402.1] punya disiplin. Gamer gak punya.
+[ 1402.1 ->  1404.1] Hanya gitu sih.
+[ 1404.1 ->  1406.1] Itu skenario di simulasinya.
+[ 1406.1 ->  1412.2] Kayak gitu.
+[ 1412.2 ->  1414.2] Kayak boleh lah.
+[ 1414.2 ->  1416.2] Gak boleh Youtube.
+[ 1416.2 ->  1420.0] Kayak model gitu.
+[ 1422.0 ->  1424.0] Oke pak.
+[ 1424.0 ->  1426.0] Oke.
+[ 1426.0 ->  1428.0] Perbaikin lagi, perbaikin lagi.
+[ 1428.0 ->  1430.0] Apa sih pak?
+[ 1432.0 ->  1434.0] Terus nanti kalau apa ya?
+[ 1434.0 ->  1436.0] Kalau bikin skenario
+[ 1436.0 ->  1438.0] eksperimen gitu.
+[ 1438.0 ->  1440.0] Polanya itu pengaruh fix berhadapi.
+[ 1440.0 ->  1442.0] Fix itu adalah
+[ 1442.0 ->  1444.0] inputnya itu. Inputnya nanti
+[ 1444.0 ->  1446.0] karakteristiknya seperti apa.
+[ 1446.0 ->  1448.0] Kalian setel disitu.
+[ 1448.0 ->  1450.0] Kan ada variable
+[ 1450.0 ->  1452.0] ada variable terikat sama
+[ 1452.0 ->  1454.0] bebas. Nah variable
+[ 1454.0 ->  1456.0] bebasnya sih disetel.
+[ 1456.0 ->  1458.0] Mau seperti apa.
+[ 1458.0 ->  1460.0] Dibandingkan.
+[ 1460.0 ->  1462.0] Iya nanti dibandingkan.
+[ 1462.0 ->  1464.0] Di akhir mesti dibandingkan.
+[ 1464.0 ->  1466.0] Pokoknya
+[ 1466.0 ->  1468.0] seharga skuter.
+[ 1468.0 ->  1470.0] Sebagian besar kita salah.
+[ 1470.0 ->  1472.0] Sekarang kita
+[ 1472.0 ->  1474.0] simulasinya. Dan pak ada
+[ 1474.0 ->  1476.0] intervensi.
+[ 1476.0 ->  1478.0] Coba minta transkip.
+[ 1478.0 ->  1480.0] Sabar mas.
+[ 1480.0 ->  1482.0] Transkip, transkip.

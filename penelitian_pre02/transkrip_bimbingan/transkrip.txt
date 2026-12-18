@@ -1,0 +1,72 @@
+Transkrip rekaman bimbingan (bahasa Indonesia, apa adanya dari ASR).
+Sumber: rekaman 24:41, model Whisper large-v3 di builder.
+Baris 'x -> y' = menit:detik mulai-akhir.
+
+[00:06 -> 03:35] Hasil akhirnya berupa jadi dataset Pak untuk dimasukin ke ML-nya. Kan ini kan apa namanya nih, diiterasikan itu supaya untuk membedakan sebelum iterasi dan juga setelah iterasi.
+
+[03:46 -> 04:23] Judulnya prediksi probabilitas keterlambatan proyek multi sumber daya terbatas. Nah, ini kan gitu ya. Tuh, nah baseline-nya apa sekarang? Baseline-nya ada jadwal dong? Iya Pak, jadwal. Oh, jadwalnya sudah disimulasi kan, ya kan? Iya. Tuh, 100 kali kan gitu. Nah, sekarang baseline-nya itu hasilnya gimana? Yang belum ada intervensi di dalamnya itu apa hasilnya gimana?
+
+[04:23 -> 04:57] Hasil dari iterasi. Iterasinya? Nah, ini dari 100 kali iterasi itu loh gimana? Hasilnya apa? Kalau disitu adalah keterlambatan, apa yang terlambat, kan gitu. Nah, lalu kemudian berapa persen yang terlambat, kemudian tingkat keterlambatannya secara baseline. Ketika baseline itu prosentase atau tingkat keterlambatannya seberapa.
+
+[04:57 -> 05:34] Nah, ini. Terlambat sehari kah? Dua hari kah? Gitu kan? Gitu. Kan gitu. Nah, terus kemudian baru nanti ada perlakuan, kan gitu. Ada intervensi disitu, atau lain sekarang ada intervensi. Atau kan keterlambatannya? Nah, ini kita asosikan, berdayanya tetap sama sepenuhnya. Ini liatnya bersubproyeksi, subproyek. Subproyek rekap.
+
+[05:36 -> 06:06] Ini. Oh, ini. Jadi ini, Pak, dari subproyek yang F1 itu baseline perharinya 131 hari, dengan iterasikan kita 50. Nah, itu dihasilkan telatnya kurang dari 5 persen. Lalu, aduh. Dari rencana.
+
+[06:09 -> 06:46] Rencananya berapa? Dari jadwal rencana. Itu berapa hari? Penyelesaiannya berapa hari? Ya kan? Gitu. Terus kemudian diiterasi sampai 50 kali, ya kan? Berarti disitu ada hari simulasi, jumlah hari simulasi. Gitu. Nah, berapa jumlah harinya pada setiap simulasi? Berapa? 5. Tuh. Yang tepat waktu berapa? 5. Yang terlambat berapa?
+
+[06:46 -> 07:22] 5. Yang terlambat berapa? Terus tingkat keterlambatannya berapa? Kan gitu. Gitu. Sekarang misalkan, ya, subproyek F1 itu. Rencananya itu adalah 110 hari, misalkan. Totalnya itu kalau di 110 hari itu sudah selesai. Terus ketika disimulasikan ternyata. Tuh. Penyelesaiannya adalah berapa? Ada 130 hari. Ada 120. Ada berapa?
+
+[07:22 -> 07:28] 115. Gitu ya. Tuh. Kan diulang 50 kali. Hasilnya kan macam-macam disitu. Gitu.
+
+[08:20 -> 08:32] Jangan berpikir-pikir, lho. Ayo. Boleh ya, aku orang yang pakaikan. Aduh. Nyawa, bukan omak. Aduh.
+
+[08:37 -> 08:51] Senin. Ya, Senin gak apa-apa. Boleh. Senin sudah normal lagi, sayang. Minggu ini aku sajanya orang normal. Ini sajanya aku orang nerima kalian. Kalian aja, namanya.
+
+[09:15 -> 09:21] Ayo, gimana? Apa sih, Rek? Mulang sampai 50 kali.
+
+[09:26 -> 10:25] Tentang simulasi-simulasi, aku beberapa kali nonton video ini. Simulasi di sebuah pulau, 100 orang. Tuh, wah. Nanti gimana hasilnya? Simulasikan hari pertama, hari kedua. Itu besok merokok, ya. Aduh. Jadi pingin duri nangis. Nah, terus setelah disimulasikan, jalan sekali simulasi, kelihatan hasilnya. Terus diulang, gitu, sampai 100 kali.
+
+[10:25 -> 11:00] Dari 100 kali itu, ternyata, tuh, dengan situasi seperti ini, nanti sekian, persen begini, sekian persen begini, nah, gitu. Lalu, Rek, waktu. Beristirahat. Terus nanti yang sebelahnya, di situasi yang di sebelahnya, di pulau sebelahnya, itu, itu nanti hasilnya dari 100 kali, 100 universe, ya. 100 universe, 100 semesta yang
+
+[11:00 -> 11:12] 100 semesta yang disimulasikan itu. Sekian persen berhasil begini, sekian persen begini. Intinya menanyakan keterlambatan
+
+[11:16 -> 11:48] Jadi, sekali simulasi itu belum belum merepresentasikan generalisasinya. Berarti kan dari iterasinya itu tadi, eh, salah maksudnya simulasi yang hari tadi, jadi keluar, eh, hasilnya, sekian keterlambatannya berapa, terus, begini tanya, Bapak. Nah, acuan utamanya, bapak. Acuan utamanya, kan, apa? Acuan utamanya adalah jadwal.
+
+[11:48 -> 12:20] Jadwal itu, dia, patokan utamanya, patokan utama, bahwa dia itu nanti, ya nggak akan terlambat di situ, patokannya. Tuh, terus disimulasi. Simulasi baseline namanya. Tuh, tanpa adanya intervensi. Intervensi itu berarti bagian apanya, Pak? Intervensi itu kan perlakuan. Perlakuan pada pada semestanya dia, gitu. Nah, sekarang
+
+[12:20 -> 12:50] perlakuan apa? Nah, misalnya sekarang ada 100 orang, ada kan 100 orang anak SMA, terus ada 100 orang anak SMK. Tuh. Nanti akhirnya gimana? Mereka hidup di pulau, di satu pulau, kemudian dikasih logistik untuk beberapa hari ke depan. Tuh. Terus kemudian dikasih apa macam-macam lah. Ada perbekalan untuk beberapa hari. Tuh. Terus kemudian disimulasikan.
+
+[12:50 -> 13:26] Misalnya terus kemudian disimulasikan oleh berapa? 10 tahun. Nah, nanti pada 10 tahun ke depan hasilnya seperti apa? Nah, itu. Tuh. Jadi, kita meneliti perbedaan dari dari anak SMA sama anak SMK. Kalau mereka dilepas di satu pulau untuk hidup di sana, itu gimana hasilnya? Nah, itu juga gitu. Jadi, kalau misalnya satu jadwal itu gimana disimulasikan?
+
+[13:26 -> 13:54] Simulasi berapa kali? 50. Pas ini disimulasikan, diiterasikan, lalu ini bersenanya 100 kali. 100 kali supaya enak ya? Tuh. Terus kemudian berapa yang terlambat? Tingkat keterlambatannya berapa? Seberapa parah tingkat keterlambatannya kalau memang itu terlambat? Kan gitu. Tuh. Atau apa? Waktu penyelesaiannya antara berapa
+
+[13:54 -> 15:06] hari? Batas bawah berapa? Batas atas berapa? Kan gitu. Yang sering dia ada di mana? Di rempang berapa? Hmm... Gitu. Begitu. Begitu. Begitu. Wah. Eh, tapi belum ada isu itu. Ada. Kalau dari pulau ini, yang beribasan mana tadi? Mana tadi beribasan? Rekap. Rekap. Nah. Seharusnya ini tuh sudah hasilnya. Kalau menurut pahamanku ya, dari bapaknya tuh
+
+[15:06 -> 15:32] kan tadi PFN 1. Nah, dengan baseline-nya tadi 131 hari. Nah, iterasi berarti simulasinya 50 kali. Lalu hasilnya, ini sudah hasilnya. Petalat lebih kecil dari 5%. Dan juga galet bakunya, ini sudah hasilnya. Tapi yang di perlakuan-perlakuannya itu, itu yang mana gitu? Hmm... Dan itu yang aku gak tau di tempat ini. Kamu tau dimana?
+
+[15:32 -> 18:18] Gak tau. Perlakuan? Ada. Seharusnya ada. Baik, baik, baik. Ini kan, nanti di PFN 1 ini perlakuan-nya seperti apa dan bagaimana? Perintis PFN 100 pewaris hidup 20 tahun. Siapa paling kaya? Pemwaris. Terlihat. Terus kemudian setelah sekali simulasi, ceritanya sudah ketahuan. Nah, terus kemudian diulang 100 kali. Nah, dari 100 kali
+
+[18:18 -> 18:32] perulangan, sekian persen perintis menang. Misalkan gitu. Sekian persen pewaris menang. Hahaha. Gitu lho, Rek. Tuh. Gimana lu?
+
+[18:35 -> 19:13] Kalian nontonnya tiktok sih. Tiktok juga ada. Aku gak tau tiktok. Gimana nih, bilannya kita beli mana? Biar nungkan dulu, biar nanti. Terus gimana? Ya udah, lanjut lagi.
+
+[19:18 -> 19:47] Biar ditambah dulu pak, nanti sama saya. Jadi ini sudah simulasikan sampai 50 itu. Tapi, perlakuan per intervencenya belum berbeda-beda gitu. Jadi masih sama semua. Yang baseline dulu. Coba tunjukin ke saya. Baseline. Baseline-nya itu yang perhari itu ya pak? Ya betul. Kata-kata itu sudah takdirkan. Sudah ada jadwal. Terus kemudian baseline itu.
+
+[19:47 -> 20:23] Jadwal itu disimulasikan tanpa adanya perlakuan. Lho. Disimulasikan. Disimulasikan berapa kali. Kalau 50 kali, 50 kali. Nah dari 50 kali itu, gimana hasilnya? Yang tepat waktu berapa? Yang molor berapa? Gitu lah. Jadi berapa persen yang tepat waktu, berapa persen yang molor. Terus habis itu, baru kemudian dikasih apa? Dikasih perlakuan.
+
+[20:23 -> 20:51] Nah perlakuan itu apa? Lihat lagi di deskripsi penelitian itu. Lihat deskripsi penelitian itu. Begitu. Nah perlakuannya apa? Skenario ekspertimennya gimana? Gitu lho. Berarti kalau sudah jadi hasilnya, ini yang apa? Hasil simulasi, iterasi dan satunya yang sudah berdasarkan perlakuan-perlakuan. Berarti nanti kita bandingkan lagi.
+
+[20:51 -> 21:07] Betul. Lalu setelah itu baru di tahap eksperimen bagian akhirnya kita perbandingkan dan memberikan hasil yang mana yang lebih Betul. Itu kan pengaruh. Pengaruh dari apa? Pengaruh dari?
+
+[21:11 -> 21:35] Prediksi probabilitas keterlambat. Jadi berapa probabilitas keterlambatannya? Jadi kalau situasinya seperti ini, maka probabilitas keterlambatannya sekian. Kalau situasinya seperti ini, probabilitasnya begini. Nah situasi itu adalah skenario eksperimen. Gitu lho.
+
+[21:41 -> 22:24] Saya juga baru ya sekitar semingguan terakhir baru baru ketemu video kayak gini di Youtube. Ya macam gini. 100 perintis vs 100 pelaris hidup 20 tahun. Siapa yang paling kaya? Ya terus tadi itu. 100 anak SMA vs 100 anak SMK. Hidup 20 tahun. Siapa yang survive? Terus apa lagi? Bandingkan antara Gen Z sama Millenial. Nah itu.
+
+[22:24 -> 23:03] Kalau Gen Z nanti selama 20 tahun gimana? Kota yang paling berkembang yang mana? Mereka suruh bangun kota disitu. Anak prabuka sama tentara sama gamer. Tuh. Disuruh ngadepin zombie. Mana yang lebih menang? Tentara lah. Tentara sama gamer suruh ngadepin zombie. Siapa yang paling survive? Tentara. Belum tentu. Tentara memang punya fisik
+
+[23:03 -> 23:48] yang kuat. Tapi mereka ribut. Mereka dibuat berisik gitu loh. Cara kerjanya itu. Nah itu. Tapi kalau gamer mereka buat senyap. Tapi tentara punya disiplin. Gamer gak punya. Hanya gitu sih. Itu skenario di simulasinya. Kayak gitu. Kayak boleh lah. Gak boleh Youtube. Kayak model gitu. Oke pak. Oke. Perbaikin lagi, perbaikin lagi.
+
+[23:48 -> 24:20] Apa sih pak? Terus nanti kalau apa ya? Kalau bikin skenario eksperimen gitu. Polanya itu pengaruh fix berhadapi. Fix itu adalah inputnya itu. Inputnya nanti karakteristiknya seperti apa. Kalian setel disitu. Kan ada variable ada variable terikat sama bebas. Nah variable bebasnya sih disetel. Mau seperti apa. Dibandingkan.
+
+[24:20 -> 24:42] Iya nanti dibandingkan. Di akhir mesti dibandingkan. Pokoknya seharga skuter. Sebagian besar kita salah. Sekarang kita simulasinya. Dan pak ada intervensi. Coba minta transkip. Sabar mas. Transkip, transkip.
+
