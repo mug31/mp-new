@@ -8,3 +8,4 @@ Repo Manajemen Proyek.
 - `jawaban/`   → jawaban per LKM, Markdown (`LKM-XX.md`)
 - `catatan/`   → catatan verifikasi per LKM
 - `output/`    → PDF hasil konversi
+- `penelitian_pre02/` → judul, deskripsi, urutan progres, dan semua spreadsheet penelitian PRE-02 (pindahan dari repo MP-PRE-02)
