@@ -5,3 +5,5 @@ __pycache__/
 .DS_Store
 .sync-conflict-*
 *.sync-conflict-*
+.~lock.*
+~$*
