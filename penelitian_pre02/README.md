@@ -1,22 +1,26 @@
 # PRE-02 — Prediksi Probabilitas Keterlambatan Proyek Multi Sumber Daya Terbatas
 
-File penelitian PRE-02 (tugas besar Manajemen Proyek 2026), telah dimampatkan ke **1 spreadsheet utama** (`spreadsheet/PRE-02_Simulasi_Utama.xlsx`) sesuai arahan bimbingan Pak Yaqin 17 Desember 2026.
+File penelitian PRE-02 (tugas besar Manajemen Proyek 2026) — telah diperluas ke **seluruh 8 subproyek Super ERP FNE (`P-FNE-01` s.d. `P-FNE-08`)** sesuai revisi bimbingan Pak Yaqin (`mp-new-01.m4a`, 22 Des 2026).
 
 | Berkas | Isi |
 | --- | --- |
-| **`spreadsheet/PRE-02_Simulasi_Utama.xlsx`** | **Spreadsheet kerja utama (1 file, 13 sheet, ~1,2 MB):** simulasi 100 iterasi *Baseline* (`S0`) + 6 skenario perlakuan ($X \rightarrow Y$: Resource, CR, Mitigasi Risiko) untuk pilot `P-FNE-01` (40 aktivitas, 16 personel, 17 risiko PMP-01). 100% rumus hidup portabel + 2 grafik + 6 cek otomatis. |
-| `Ringkasan_Eksperimen_P01.md` | Ringkasan hasil *Baseline*, tabel perbandingan 7 skenario, kesimpulan bimbingan, dan panduan demo `F9`. |
-| `CHECKLIST_PROGRES.md` | Ceklis progres 5 fase (posisi saat ini, status selesai/belum, 2 pertanyaan kunci bimbingan, dan log catatan). |
-| `scripts/build_simulasi_utama.py` | Skrip Python pembangun ulang `PRE-02_Simulasi_Utama.xlsx` (data dibaca dari arsip `P01`, nilai cache `<v>` dan `fullCalcOnLoad="1"` diisi otomatis). |
+| **`paper/Paper_PustakaData_PRE-02.docx`** | **Naskah siap submit Template Jurnal Pustaka Data 2026 (`9 hal.`, 5 persamaan OMML, 5 gambar 300 DPI ≤ 14 cm, 7 tabel, 4 seksi etika, 19 referensi IEEE / 16 DOI aktif).** |
+| `scripts/build_paper_pustakadata.py` | Skrip generator resmi `Paper_PustakaData_PRE-02.docx` dari template 2026 + flowchart `gambar0_alur_penelitian.png`. |
+| `scripts/audit_pustakadata_pre02.py` | Skrip audit kepatuhan 100% terhadap syarat Template Jurnal Pustaka Data 2026. |
+| `paper/Draf_Paper_PRE-02.docx` | Draf awal paper IMRAD (sebelum adaptasi template resmi 2026). |
+| `paper/Draf_Paper_PRE-02.md` | Sumber Markdown draf naskah paper IMRAD lengkap (Abstrak ID/EN, Pendahuluan, Metode, Hasil & Pembahasan, Kesimpulan, Daftar Pustaka). |
+| `paper/gambar/` | 5 gambar publikasi 300 DPI (`gambar0` alur penelitian + `gambar1`–`gambar4` hasil simulasi) yang dibangkitkan langsung dari `PRE-02_Rekap_8_Subproyek.xlsx`. |
+| `scripts/build_paper_assets.py` | Skrip generator 4 grafik + konversi `.md → .docx` + audit otomatis 95 angka naskah. |
+| **`spreadsheet/PRE-02_Rekap_8_Subproyek.xlsx`** | **Rekap eksekutif utama (`32,6 KB`, 6 sheet, 4 grafik):** tab panduan `Profil_8_Subproyek`, perbandingan *Baseline* (`S0`), variasi resource bertingkat (`1, 2, 3`), rentang acak CR (`0–5%` vs `20–25%`), dan rentang acak mitigasi risiko (`10–20%` vs `80–100%`) lintas 8 subproyek (rumus hidup terverifikasi). |
+| **`spreadsheet/PRE-02_Simulasi_P01.xlsx` .. `P08.xlsx`** | **8 berkas simulasi rinci (100% rumus hidup + 6 cek otomatis `LULUS`):** 100 iterasi *Common Random Numbers* per skenario, lengkap dengan histogram, perbandingan, dan tabel bantu modus. |
+| `Ringkasan_Eksperimen_8_Subproyek.md` | Ringkasan angka hasil 8 subproyek + validasi benchmark + profil tiap subproyek + poin temuan ilmiah siap pakai untuk draf Bab Hasil & Pembahasan paper OJS 2680. |
+| `CHECKLIST_PROGRES.md` | Ceklis progres 5 fase (terbaru: pasca bimbingan `mp-new-01.m4a` & audit akurasi penuh, menuju bimbingan besok siang). |
+| `scripts/build_semua_subproyek.py` | Skrip generator terpadu pembangun 8 file `P01..P08` + 1 file rekap master. |
+| `scripts/verify_semua_subproyek.py` | Skrip audit independen (`759.291` formula, `0/337` diff jadwal vs `v2`, `8/8` modus konsisten, paritas `Rekap` & benchmark paper). |
+| `Ringkasan_Eksperimen_P01.md` | *(Pilot)* Ringkasan awal pilot `P-FNE-01` (sebelum perluasan ke 8 subproyek). |
+| `scripts/build_simulasi_utama.py` | *(Pilot)* Skrip awal pilot `P-FNE-01`. |
 | `JUDUL.md` | Judul penelitian |
 | `Deskripsi_Penelitian.md` | Deskripsi penelitian: tujuan, variabel, metodologi, desain eksperimen |
 | `progres_penelitian_MP.md` | Urutan progres penelitian (8 pertemuan) |
-| `transkrip_bimbingan/transkrip.txt` | Transkrip rekaman bimbingan 17 Des 2026 (±24:41, ASR Whisper large-v3), dikelompokkan per potongan menit:detik |
-| `transkrip_bimbingan/transkrip_kasar_timestamp.txt` | Transkrip mentah per kalimat dengan timestamp detik |
-| `transkrip_bimbingan/Transkrip_dan_Analisis_Bimbingan_P3_Pa_Yakin.md` | Transkrip lengkap 100% verbatim (terverifikasi silang 4 file audio) + analisis metodologi & skenario eksperimen arahan Pak Yakin |
-| `transkrip_bimbingan/Log_Percakapan_Transkrip_dan_Diskusi_P3.md` | Arsip lengkap percakapan AI (transkripsi, penyelarasan audio, dan diskusi pencocokan konsep simulasi *baseline* vs perlakuan $X \rightarrow Y$) |
-| `spreadsheet/arsip_lama/versi_v1_1000iterasi/P-FNE-0X.xlsx` | *(Arsip)* Workbook lama per subproyek (versi naskah submit awal): jadwal rencana, 1 iterasi CR dengan rumus hidup, jadwal per orang, 1000 iterasi. |
-| `spreadsheet/arsip_lama/versi_v2_rumus/PRE-02_simulasi_rumus_P0X.xlsx` | *(Arsip)* Draf v2: simulasi, fitur ML, dan label seluruhnya rumus spreadsheet, 1000 iterasi per subproyek (file besar, P02 ±91 MB). |
-| `spreadsheet/arsip_lama/versi_v2_rumus/PRE-02_simulasi_rumus_P0X_50iterasi.xlsx` | *(Arsip)* Versi ringan 50 iterasi dari workbook v2. |
-| `spreadsheet/arsip_lama/versi_v2_rumus/PRE-02_simulasi_rumus_gabungan.xlsx` | *(Arsip)* Gabungan 8 workbook v2 (85 sheet, 50 iterasi per subproyek). |
-| `spreadsheet/arsip_lama/versi_v2_rumus/PRE-02_sesuai_paper.xlsx` | *(Arsip)* Parameter, register risiko, dan ringkasan 8 subproyek dengan `COUNTIFS` dari dataset paper. |
+| `transkrip_bimbingan/` | Transkrip bimbingan 17 Des 2026 (2 versi: ASR Whisper & verbatim multi-audio). |
+| `spreadsheet/arsip_lama/` | *(Arsip)* 26 berkas spreadsheet versi v1/v2 + pilot awal `PRE-02_Simulasi_Utama_v1_P01_lama.xlsx`. |
