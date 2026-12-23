@@ -289,8 +289,8 @@ def replace_paragraph_runs(p, specs):
 def add_h1(doc, text):
     p = doc.add_paragraph(style="Heading 1")
     pf = p.paragraph_format
-    pf.space_before = Pt(11)
-    pf.space_after = Pt(4)
+    pf.space_before = Pt(7.5)
+    pf.space_after = Pt(2.5)
     pf.line_spacing = 1.0
     pf.keep_with_next = True
     r = p.add_run(text)
@@ -305,8 +305,8 @@ def add_h2(doc, text):
     p = doc.add_paragraph(style="Normal")
     p.alignment = WD_ALIGN_PARAGRAPH.LEFT
     pf = p.paragraph_format
-    pf.space_before = Pt(8)
-    pf.space_after = Pt(3)
+    pf.space_before = Pt(6)
+    pf.space_after = Pt(2)
     pf.line_spacing = 1.0
     pf.keep_with_next = True
     r = p.add_run(text)
@@ -317,7 +317,7 @@ def add_h2(doc, text):
     return p
 
 
-def add_body(doc, text, space_after=4):
+def add_body(doc, text, space_after=3):
     p = doc.add_paragraph(style="Normal")
     p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
     pf = p.paragraph_format
@@ -332,8 +332,8 @@ def add_figure(doc, img_path: Path, prefix: str, caption: str, width_cm: float =
     p_img = doc.add_paragraph(style="Normal")
     p_img.alignment = WD_ALIGN_PARAGRAPH.CENTER
     pf_i = p_img.paragraph_format
-    pf_i.space_before = Pt(6)
-    pf_i.space_after = Pt(3)
+    pf_i.space_before = Pt(4)
+    pf_i.space_after = Pt(2)
     pf_i.line_spacing = 1.0
     pf_i.keep_with_next = True
     p_img.add_run().add_picture(str(img_path), width=Cm(width_cm))
@@ -341,8 +341,8 @@ def add_figure(doc, img_path: Path, prefix: str, caption: str, width_cm: float =
     p_cap = doc.add_paragraph(style="Normal")
     p_cap.alignment = WD_ALIGN_PARAGRAPH.CENTER
     pf_c = p_cap.paragraph_format
-    pf_c.space_before = Pt(2)
-    pf_c.space_after = Pt(8)
+    pf_c.space_before = Pt(1)
+    pf_c.space_after = Pt(5)
     pf_c.line_spacing = 1.0
     add_rich_runs(p_cap, f"**{prefix}.** {caption}", size=9.0, bold=False)
 
@@ -395,8 +395,8 @@ def add_table_pd(doc, prefix: str, title: str, headers: list[str], rows: list[li
             tcPr_c.append(parse_xml(f'<w:tcW {nsdecls("w")} w:w="{int(round(col_widths_cm[ci] * 567))}" w:type="dxa"/>'))
             cell.vertical_alignment = WD_ALIGN_VERTICAL.CENTER
             p = cell.paragraphs[0]
-            p.paragraph_format.space_before = Pt(1.5)
-            p.paragraph_format.space_after = Pt(1.5)
+            p.paragraph_format.space_before = Pt(1.0)
+            p.paragraph_format.space_after = Pt(1.0)
             p.paragraph_format.line_spacing = 1.0
             if ri == 0 or ci in center_cols:
                 p.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -485,7 +485,7 @@ def add_ref_item(doc, num: int, citation_prefix: str, doi_url: str | None = None
     pf.left_indent = Cm(0.75)
     pf.first_line_indent = Cm(-0.75)
     pf.space_before = Pt(0)
-    pf.space_after = Pt(2)
+    pf.space_after = Pt(0)
     pf.line_spacing = 1.0
     r_num = p.add_run(f"[{num}]\t")
     r_num.font.name = "Times New Roman"
@@ -615,53 +615,59 @@ def build_document():
     add_body(doc, (
         "Pengembangan sistem *Enterprise Resource Planning* (ERP) berskala besar umumnya dipecah menjadi sejumlah subproyek yang "
         "saling bergantung dan berbagi tenaga kerja spesialis dengan kapasitas terbatas—suatu persoalan klasik yang dikenal sebagai "
-        "*Resource-Constrained Multi-Project Scheduling Problem* (RCMPSP) [3], [14]. Pada portofolio Super ERP Farm Nation "
+        "*Resource-Constrained Multi-Project Scheduling Problem* (RCMPSP) [5], [16]. Pada portofolio Super ERP Farm Nation "
         "Enterprise (FNE), delapan subproyek (P-FNE-01 hingga P-FNE-08) mencakup pembangunan infrastruktur *microservices*, "
         "operasional pertanian dan peternakan, rantai pasok, manufaktur, perdagangan dan logistik, keuangan dan sumber daya manusia, "
         "platform analitik kecerdasan buatan, hingga otomasi berbasis IoT dan *Digital Twin*. Dalam lingkungan terintegrasi seperti "
         "ini, kemacetan pada satu peran kritis (*resource bottleneck*), kemunculan permintaan perubahan ruang lingkup (*change "
         "request*/CR), maupun realisasi risiko teknis dapat memicu efek domino keterlambatan (*cascading delay*) pada keseluruhan "
-        "jadwal [3], [13], [14]."
+        "jadwal [5], [15], [16]."
     ))
     add_body(doc, (
         "Secara konvensional, pengendalian jadwal proyek bertumpu pada teknik deterministik seperti *Critical Path Method* (CPM) "
-        "dan *Earned Value Management* (EVM) beserta pengembangannya, yaitu *Earned Schedule* dan *Earned Duration* [2], [10], [15]. "
+        "dan *Earned Value Management* (EVM) beserta pengembangannya, yaitu *Earned Schedule* dan *Earned Duration* [4], [12], [17]. "
         "Walaupun efektif menetapkan patokan jadwal rencana (*baseline* T), pendekatan deterministik hanya menghasilkan satu titik "
         "estimasi tunggal tanpa informasi seberapa besar peluang proyek meleset dari target atau seberapa lebar ekor distribusi "
-        "keterlambatannya [2], [18]. Studi manajemen risiko proyek TI juga membuktikan bahwa praktik manajemen risiko formal "
+        "keterlambatannya [4], [20]. Studi manajemen risiko proyek TI juga membuktikan bahwa praktik manajemen risiko formal "
         "berkontribusi signifikan terhadap keberhasilan penyelesaian proyek apabila dampaknya dikuantifikasi secara sistematis "
-        "sejak tahap perencanaan [7], [9]."
+        "sejak tahap perencanaan [9], [11]."
     ))
     add_body(doc, (
         "Berbagai pendekatan modern telah dikembangkan untuk mengatasi keterbatasan model deterministik tersebut. Di ranah optimasi "
-        "penjadwalan stokastik (*Stochastic RCPSP/RCMPSP*), Chen et al. [5] menguji aturan prioritas efisien terhadap variansi "
-        "durasi aktivitas, Li dan Womer [12] serta Satic et al. [16] menggabungkan simulasi *Monte Carlo* dengan *approximate "
-        "dynamic programming*, Chen et al. [4] memanfaatkan *filtering genetic programming* saat proyek baru masuk, dan Asadujjaman "
-        "et al. [1] mengintegrasikan kendala rantai pasok ke dalam penjadwalan multiproyek. Sementara itu, di ranah analisis risiko "
-        "jadwal (*Schedule Risk Analysis*), Vanhoucke [18] serta Song dan Vanhoucke [17] memadukan simulasi *Monte Carlo* dengan "
-        "interaksi risiko untuk mengukur sensitivitas aktivitas, dan Liu et al. [13] memodelkan perambatan risiko tingkat tinggi. Di sisi "
-        "prediksi berbasis pembelajaran mesin, Wauters dan Vanhoucke [19] membandingkan algoritma kecerdasan buatan untuk peramalan "
-        "durasi, Choetkiertikul et al. [6] memprediksi keterlambatan *issue* perangkat lunak berbasis jaringan dependensi, Gondia "
-        "et al. [8] memetakan kelas risiko keterlambatan menggunakan *decision tree* dan *naive Bayes*, sedangkan Hu et al. [9] "
-        "menerapkan *Bayesian network* berkendala kausalitas."
+        "penjadwalan stokastik (*Stochastic RCPSP/RCMPSP*), Chen et al. [7] menguji aturan prioritas efisien terhadap variansi "
+        "durasi aktivitas, Li dan Womer [14] serta Satic et al. [18] menggabungkan simulasi *Monte Carlo* dengan *approximate "
+        "dynamic programming*, Chen et al. [6] memanfaatkan *filtering genetic programming* saat proyek baru masuk, dan Asadujjaman "
+        "et al. [3] mengintegrasikan kendala rantai pasok ke dalam penjadwalan multiproyek. Sementara itu, di ranah analisis risiko "
+        "jadwal (*Schedule Risk Analysis*), Vanhoucke [20] serta Song dan Vanhoucke [19] memadukan simulasi *Monte Carlo* dengan "
+        "interaksi risiko untuk mengukur sensitivitas aktivitas, dan Liu et al. [15] memodelkan perambatan risiko tingkat tinggi. Di sisi "
+        "prediksi berbasis pembelajaran mesin, Wauters dan Vanhoucke [22] membandingkan algoritma kecerdasan buatan untuk peramalan "
+        "durasi, Choetkiertikul et al. [8] memprediksi keterlambatan *issue* perangkat lunak berbasis jaringan dependensi, Gondia "
+        "et al. [10] memetakan kelas risiko keterlambatan menggunakan *decision tree* dan *naive Bayes*, sedangkan Hu et al. [11] "
+        "menerapkan *Bayesian network* berkendala kausalitas. Secara khusus pada domain manajemen proyek ERP, Aditya et al. [1] "
+        "menerapkan simulasi *Monte Carlo* untuk mengevaluasi ketahanan (*robustness*) dan titik kritis (*tipping point*) hubungan "
+        "durasi–biaya proyek ERP, Anjany et al. [2] mengembangkan prediksi realisasi manfaat proyek ERP berbasis nilai menggunakan "
+        "*XGBoost*, serta Waridi et al. [21] memprediksi keberhasilan implementasi proyek ERP berdasarkan indikator kinerja "
+        "multi-domain. Selain itu, analisis keterkaitan kompleksitas penjadwalan terhadap struktur proses bisnis serta estimasi "
+        "biaya berbasis aktivitas pada pengembangan sistem informasi dikaji masing-masing oleh Yaqin et al. [23] dan Yaqin et al. [24]."
     ))
     add_body(doc, (
         "Sintesis literatur tersebut memperlihatkan tiga celah penelitian (*research gap*) yang belum terjembatani secara praktis. "
-        "Pertama, pendekatan klasifikasi biner atau kategorial [6], [8] hanya menyajikan label diskret tanpa menguraikan distribusi "
+        "Pertama, pendekatan klasifikasi biner atau kategorial [8], [10] hanya menyajikan label diskret tanpa menguraikan distribusi "
         "probabilitas kontinu, rentang minimum–maksimum, keparahan keterlambatan (hari), dan modus penyelesaian yang dibutuhkan "
-        "manajer proyek. Kedua, penelitian optimasi stokastik [1], [4], [5], [12], [16] dan analisis risiko [13], [17] umumnya "
+        "manajer proyek. Kedua, penelitian optimasi stokastik [3], [6], [7], [14], [18] dan analisis risiko [15], [19] umumnya "
         "berjalan pada perangkat komputasi tertutup (*black-box*) yang sulit diaudit langsung oleh praktisi, serta jarang "
         "membandingkan secara serentak pengaruh kausal (X → Y) dari variasi bertingkat sumber daya (1, 2, 3 orang/tim), rentang "
         "acak peluang CR, dan rentang acak efektivitas mitigasi risiko lintas arsitektur jadwal paralel maupun sekuensial. Ketiga, "
-        "belum tersedia studi empiris menyeluruh pada delapan subproyek ERP agrikultur nyata yang mengkalibrasi faktor mitigasi "
-        "terhadap dokumen perencanaan resmi sekaligus memverifikasi seluruh persamaan simulasi secara terbuka di tingkat sel "
-        "spreadsheet."
+        "berbeda dari kajian proyek ERP sebelumnya yang memusatkan perhatian pada *tipping point* durasi–biaya [1], realisasi "
+        "manfaat bisnis [2], atau prediksi keberhasilan multi-domain [21], belum tersedia studi empiris menyeluruh pada delapan "
+        "subproyek ERP agrikultur nyata yang mengkalibrasi faktor mitigasi terhadap dokumen perencanaan resmi sekaligus memverifikasi "
+        "seluruh persamaan simulasi secara terbuka di tingkat sel spreadsheet."
     ))
     add_body(doc, (
         "Penelitian ini bertujuan untuk: (1) mengestimasi probabilitas keterlambatan (>5% T dan eskalasi >10% T), keparahan "
         "keterlambatan, rentang min–maks, serta modus penyelesaian *baseline* (S0) pada seluruh delapan subproyek Super ERP FNE; "
         "(2) mengukur sensitivitas kausal (X → Y) variasi bertingkat kapasitas sumber daya, rentang acak peluang CR, dan rentang "
-        "acak mitigasi risiko menggunakan teknik *Common Random Numbers* (CRN) [11]; serta (3) merumuskan tipologi intervensi "
+        "acak mitigasi risiko menggunakan teknik *Common Random Numbers* (CRN) [13]; serta (3) merumuskan tipologi intervensi "
         "manajerial berdasarkan perbedaan struktur dependensi paralel versus sekuensial. Kontribusi utama studi ini adalah "
         "penyediaan instrumen simulasi *Monte Carlo* berbasis spreadsheet dengan 759.291 rumus hidup yang sepenuhnya transparan, "
         "portabel, dapat direproduksi, dan teraudit secara independen."
@@ -679,7 +685,7 @@ def build_document():
     # =========================================================================
     add_h1(doc, "2. Metode Penelitian")
     add_body(doc, (
-        "Penelitian ini menerapkan pendekatan kuantitatif eksperimental berbasis pemodelan dan simulasi komputer [11], [18] "
+        "Penelitian ini menerapkan pendekatan kuantitatif eksperimental berbasis pemodelan dan simulasi komputer [13], [20] "
         "menggunakan simulasi *Monte Carlo* pada lingkungan spreadsheet portabel (Excel/ONLYOFFICE) yang dibangkitkan dan diaudit "
         "secara otomatis dengan Python. Konfigurasi perangkat keras, perangkat lunak, serta sumber data yang digunakan untuk "
         "menjamin replikabilitas eksperimen disajikan pada Tabel 1, sedangkan alur pelaksanaan penelitian empat tahap ditunjukkan "
@@ -699,7 +705,7 @@ def build_document():
         [3.8, 6.4, 6.8], center_cols=set(),
     )
 
-    add_figure(doc, flow_png, "Gambar 1", "Tahapan penelitian simulasi Monte Carlo berbasis spreadsheet pada delapan subproyek Super ERP FNE", width_cm=13.8)
+    add_figure(doc, flow_png, "Gambar 1", "Tahapan penelitian simulasi Monte Carlo berbasis spreadsheet pada delapan subproyek Super ERP FNE", width_cm=13.0)
 
     add_h2(doc, "2.1 Profil Data Delapan Subproyek Super ERP FNE")
     add_body(doc, (
@@ -728,7 +734,7 @@ def build_document():
     add_h2(doc, "2.2 Penjadwalan Baseline (Earliest-Start Discrete-Event FCFS)")
     add_body(doc, (
         "Jadwal deterministik *baseline* (T) dan jadwal pada setiap skenario pembatasan sumber daya dibangkitkan menggunakan "
-        "algoritma *earliest-start discrete-event First-Come First-Served* (FCFS) multi-role [3], [5]. Pada setiap iterasi "
+        "algoritma *earliest-start discrete-event First-Come First-Served* (FCFS) multi-role [5], [7]. Pada setiap iterasi "
         "penjadwalan, aktivitas yang seluruh *predecessor*-nya telah selesai diurutkan menurut kunci tiga tingkat (*st*_{*j*}, *rd*_{*j*}, "
         "*idx*_{*j*}), yakni hari mulai tercepat setelah seluruh peran yang dibutuhkan bebas (*st*_{*j*}), hari kesiapan logis dari "
         "*predecessor* (*rd*_{*j*}), serta indeks baris asli (*idx*_{*j*}) sebagai pemutus seri. Pendekatan *earliest-start* ini "
@@ -797,7 +803,7 @@ def build_document():
         "di P-FNE-02; Tim Scrum/Tim Inti di P-FNE-03 hingga P-FNE-06; Backend dan Data Engineer di P-FNE-07; serta Pool Teknis "
         "IoT/Twin/Auto di P-FNE-08); (c) rentang acak CR Rendah (0%–5%) versus CR Tinggi (20%–25%); dan (d) rentang acak Mitigasi "
         "Kuat (*f* = 0,10–0,20) versus Minim Mitigasi (*f* = 0,80–1,00). Seluruh skenario pada satu subproyek berbagi matriks "
-        "bilangan acak identik (*Common Random Numbers*) [11] dengan saklar *Parameter_Skenario!C6* (1 = beku untuk pelaporan, "
+        "bilangan acak identik (*Common Random Numbers*) [13] dengan saklar *Parameter_Skenario!C6* (1 = beku untuk pelaporan, "
         "0 = RAND() hidup). Probabilitas keterlambatan utama (>5% T, batas *change control* PMP-01) dan galat baku binomialnya "
         "dihitung dengan persamaan (4) dan (5), dilengkapi ambang eskalasi Sponsor (>10% T), rata-rata/median keterlambatan, "
         "rentang min–maks, serta modus kelas seragam (sel B22 sama dengan M27)."
@@ -847,7 +853,7 @@ def build_document():
         center_cols={0, 1, 2, 3, 4, 5, 6, 7, 8, 9},
         note="Sumber: Rekapitulasi sheet Rekap_Baseline pada PRE-02_Rekap_8_Subproyek.xlsx (mode beku C6 = 1).",
     )
-    add_figure(doc, IMG_DIR / "gambar1_baseline_8_subproyek.png", "Gambar 2", "Probabilitas keterlambatan utama (>5% T) dan eskalasi (>10% T) kondisi baseline (S0) pada 8 subproyek", width_cm=13.8)
+    add_figure(doc, IMG_DIR / "gambar1_baseline_8_subproyek.png", "Gambar 2", "Probabilitas keterlambatan utama (>5% T) dan eskalasi (>10% T) kondisi baseline (S0) pada 8 subproyek", width_cm=13.0)
 
     add_body(doc, (
         "Disparitas antar-subproyek sangat mencolok. P-FNE-02 mencatat risiko keterlambatan terendah (1,0% dan 0,0% eskalasi) "
@@ -855,7 +861,7 @@ def build_document():
         "per aktivitas paling rendah (0,06; hanya 9 risiko pada 153 aktivitas berdurasi 1–5 hari). Sebaliknya, P-FNE-04 berada pada "
         "zona bahaya ekstrem dengan 98,0% keterlambatan utama dan 84,0% eskalasi (rata-rata telat +17,09 hari, maksimum 155,30 "
         "hari) akibat konsentrasi 18 risiko pada 6 milestone makro berantai (3,00 risiko/aktivitas). Temuan ini sejalan dengan "
-        "Song dan Vanhoucke [17] bahwa kepadatan risiko pada jalur kritis tanpa kelonggaran (*float*) secara cepat mendorong ekor "
+        "Song dan Vanhoucke [19] bahwa kepadatan risiko pada jalur kritis tanpa kelonggaran (*float*) secara cepat mendorong ekor "
         "distribusi melewati batas eskalasi."
     ))
 
@@ -906,7 +912,7 @@ def build_document():
         center_cols={0, 2, 3, 4, 5, 6, 7, 8},
         note="Catatan: Pada P-FNE-01 (DevOps=3, Backend=3+) dan P-FNE-07 (Backend=3, DE=3) hasil identik dengan S0; pada P-FNE-04, 05, 06, 08 variasi 1, 2, dan 3 tim/pool menghasilkan nilai identik.",
     )
-    add_figure(doc, IMG_DIR / "gambar2_variasi_resource_123.png", "Gambar 3", "Kurva pengaruh variasi sumber daya (1, 2, 3 orang/tim) pada peran paralel (a) dan paralelisasi tim vs rantai sekuensial (b)", width_cm=13.8)
+    add_figure(doc, IMG_DIR / "gambar2_variasi_resource_123.png", "Gambar 3", "Kurva pengaruh variasi sumber daya (1, 2, 3 orang/tim) pada peran paralel (a) dan paralelisasi tim vs rantai sekuensial (b)", width_cm=13.0)
 
     add_body(doc, (
         "Pertama, keterbatasan sumber daya pada proyek paralel memicu **respons non-linear beserta titik jenuh**. Pada P-FNE-01, "
@@ -921,7 +927,10 @@ def build_document():
         "hari terhadap T), sedangkan tim ketiga menambah percepatan marjinal menjadi 150 hari (−61,22 hari). Ketiga, **empat "
         "subproyek berantai sekuensial (P-FNE-04, 05, 06, 08) bersifat inelastis penuh (ΔP = 0,0%)** karena ketergantungan "
         "*finish-to-start* linier mencegah aktivitas hilir dimulai lebih awal meskipun kapasitas tim ditambah—mengonfirmasi "
-        "temuan Browning dan Yassine [3] serta Chen et al. [5] mengenai interaksi topologi jaringan kerja dan utilitas kapasitas."
+        "temuan Browning dan Yassine [5] serta Chen et al. [7] mengenai interaksi topologi jaringan kerja dan utilitas kapasitas, "
+        "sekaligus memperlihatkan fenomena ambang kritis (*tipping point*) non-linear sebagaimana diidentifikasi Aditya et al. [1] "
+        "dalam simulasi *Monte Carlo* proyek ERP dan menegaskan bagaimana perubahan struktur penjadwalan mendorong pertumbuhan "
+        "kompleksitas model [23]."
     ))
 
     add_h2(doc, "3.3 Pengaruh Rentang Acak Change Request dan Mitigasi Risiko")
@@ -950,8 +959,8 @@ def build_document():
         [2.7, 1.75, 2.2, 1.95, 1.75, 2.0, 2.55, 2.1],
         center_cols={0, 1, 2, 3, 4, 5, 6, 7},
     )
-    add_figure(doc, IMG_DIR / "gambar3_pengaruh_cr_8_subproyek.png", "Gambar 4", "Perbandingan probabilitas keterlambatan (>5% T) pada rentang acak peluang Change Request lintas 8 subproyek", width_cm=13.8)
-    add_figure(doc, IMG_DIR / "gambar4_pengaruh_risiko_8_subproyek.png", "Gambar 5", "Perbandingan probabilitas keterlambatan (>5% T) pada rentang acak faktor mitigasi risiko f lintas 8 subproyek", width_cm=13.8)
+    add_figure(doc, IMG_DIR / "gambar3_pengaruh_cr_8_subproyek.png", "Gambar 4", "Perbandingan probabilitas keterlambatan (>5% T) pada rentang acak peluang Change Request lintas 8 subproyek", width_cm=13.0)
+    add_figure(doc, IMG_DIR / "gambar4_pengaruh_risiko_8_subproyek.png", "Gambar 5", "Perbandingan probabilitas keterlambatan (>5% T) pada rentang acak faktor mitigasi risiko f lintas 8 subproyek", width_cm=13.0)
 
     add_body(doc, (
         "Analisis per subproyek memperlihatkan dikotomi sensitivitas yang jelas. Kelompok ***CR-driven*** (P-FNE-01, P-FNE-02, dan "
@@ -962,7 +971,7 @@ def build_document():
         "risiko menjadi tuas penentu—P-FNE-05 mencapai ΔRisiko = +83,0% (15,0% → 98,0%) dan P-FNE-08 mencapai +78,0% (19,0% → "
         "97,0%). Khusus P-FNE-04, nilai ΔCR yang tampak kecil (+2,0%) merupakan efek saturasi karena *baseline*-nya sudah di 98,0%; "
         "bahkan mitigasi kuat (0,10–0,20) hanya mampu menurunkan keterlambatan ke 60,0%, menandakan perlunya *re-baselining* atau "
-        "dekomposisi milestone makro tersebut. Temuan ini menguatkan kajian Ngai et al. [14] dan de Bakker et al. [7] bahwa "
+        "dekomposisi milestone makro tersebut. Temuan ini menguatkan kajian Ngai et al. [16] dan de Bakker et al. [9] bahwa "
         "pengendalian *change management* dan mitigasi risiko aktif harus disesuaikan dengan profil struktur proyek ERP."
     ))
 
@@ -1026,7 +1035,7 @@ def build_document():
         "Empat keterbatasan studi ini diakui secara transparan sebagai dasar perbaikan ke depan: (1) jumlah iterasi pada workbook "
         "rumus hidup dibatasi N = 100 agar tetap responsif dibuka di aplikasi desktop (SE maksimum ±5%); (2) pemetaan 148 risiko "
         "bersifat 1-ke-1 berbasis domain ke aktivitas kritis representatif; (3) rentang CR dan mitigasi disampel dari distribusi "
-        "seragam; dan (4) aturan antrean menggunakan FCFS statis tanpa penjadwalan ulang dinamis saat eksekusi berjalan [16]."
+        "seragam; dan (4) aturan antrean menggunakan FCFS statis tanpa penjadwalan ulang dinamis saat eksekusi berjalan [18]."
     ))
 
     # =========================================================================
@@ -1094,10 +1103,12 @@ def build_document():
     ))
 
     # =========================================================================
-    # REFERENCES (19 referensi IEEE alfabetis, 9 pt, 16 DOI hyperlink aktif!)
+    # REFERENCES (24 referensi IEEE alfabetis, 9 pt, 21 DOI hyperlink aktif!)
     # =========================================================================
     add_h1(doc, "References")
     refs = [
+        ('D. Aditya, M. K. Ihsan, dan M. A. Yaqin, "Analisis Robustness dan Tipping Point Proyek ERP Berbasis Simulasi Monte Carlo," *Journal Automation Computer Information System*, vol. 6, no. 2, pp. 247–261, 2026.', "https://doi.org/10.47134/jacis.v6i2.184"),
+        ('F. Anjany, N. M. Annisa’, dan M. A. Yaqin, "Manajemen Proyek ERP Berbasis Nilai: Prediksi Manfaat Menggunakan XGBoost," *Jurnal Pustaka Data*, vol. 6, no. 3, pp. 181–194, 2026.', "https://doi.org/10.55382/jurnalpustakadata.v6i3.1871"),
         ('M. Asadujjaman, H. F. Rahman, R. K. Chakrabortty, dan M. J. Ryan, "Supply Chain Integrated Resource-Constrained Multi-Project Scheduling Problem," *Computers & Industrial Engineering*, vol. 194, 110380, 2024.', "https://doi.org/10.1016/j.cie.2024.110380"),
         ('J. Batselier dan M. Vanhoucke, "Evaluation of deterministic state-of-the-art forecasting approaches for project duration based on earned value management," *International Journal of Project Management*, vol. 33, no. 7, pp. 1588–1596, 2015.', "https://doi.org/10.1016/j.ijproman.2015.04.003"),
         ('T. R. Browning dan A. A. Yassine, "Resource-constrained multi-project scheduling: Priority rule performance revisited," *International Journal of Production Economics*, vol. 126, no. 2, pp. 212–228, 2010.', "https://doi.org/10.1016/j.ijpe.2010.03.009"),
@@ -1116,7 +1127,10 @@ def build_document():
         ('U. Satic, P. Jacko, dan C. Kirkbride, "A simulation-based approximate dynamic programming approach to dynamic and stochastic resource-constrained multi-project scheduling problem," *European Journal of Operational Research*, vol. 315, no. 2, pp. 454–469, 2024.', "https://doi.org/10.1016/j.ejor.2023.10.046"),
         ('Y. Song dan M. Vanhoucke, "Schedule risk analysis for project control with risk interactions," *Annals of Operations Research*, vol. 366, no. 3, pp. 1695–1750, 2026.', "https://doi.org/10.1007/s10479-025-06668-8"),
         ('M. Vanhoucke, "Schedule Risk Analysis," dalam *Integrated Project Management Sourcebook: A Technical Guide to Project Scheduling, Risk and Control*, Cham: Springer, 2016, pp. 111–154.', "https://doi.org/10.1007/978-3-319-27373-0_7"),
+        ('A. G. Waridi, M. H. Fikri, dan M. A. Yaqin, "Memprediksi Keberhasilan Proyek ERP Menggunakan Indikator Kinerja Multi-Domain dan Machine Learning," *Journal Automation Computer Information System*, vol. 6, no. 2, pp. 322–333, 2026.', "https://doi.org/10.47134/jacis.v6i2.195"),
         ('M. Wauters dan M. Vanhoucke, "A comparative study of Artificial Intelligence methods for project duration forecasting," *Expert Systems with Applications*, vol. 46, pp. 249–261, 2016.', "https://doi.org/10.1016/j.eswa.2015.10.008"),
+        ('M. A. Yaqin, R. Sarno, dan S. Rochimah, "Business Process Models Complexity Growth Analysis based on Scheduling Generated by Timetabling of Courses," *International Journal of Intelligent Engineering and Systems*, vol. 14, no. 6, pp. 66–79, 2021.', "https://doi.org/10.22266/ijies2021.1231.07"),
+        ('M. A. Yaqin, M. B. Wicaksono, D. E. Falahian, dan E. R. Hakim, "Perhitungan Unit Cost Pengembangan Sistem Informasi Pondok Pesantren Dengan Metode ABC (Activity Based Costing)," *Jurasik (Jurnal Riset Sistem Informasi dan Teknik Informatika)*, vol. 5, no. 2, pp. 205–216, 2020.', "https://doi.org/10.30645/jurasik.v5i2.206"),
     ]
     for idx_r, (cit, doi) in enumerate(refs, 1):
         add_ref_item(doc, idx_r, cit, doi)
