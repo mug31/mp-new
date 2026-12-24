@@ -330,7 +330,7 @@ def main():
         ]
     orphan_template_doi = any("10.55382/jurnalpustakadata.v4i1.1894" in tgt for _, tgt, _ in hlinks)
     all_hlinks_used = all(u for _, _, u in hlinks)
-    clean_rels_ok = len(hlinks) == 16 and all_hlinks_used and not orphan_template_doi
+    clean_rels_ok = len(hlinks) == 21 and all_hlinks_used and not orphan_template_doi
     print(f"Hyperlink rels: {len(hlinks)} total | semua terpakai: {all_hlinks_used} | DOI template yatim: {orphan_template_doi}")
     print(f"XML integrity OK ({len(xmls)} XML/rels)")
 
@@ -348,7 +348,7 @@ def main():
         "zero_num_misses": len(num_misses) == 0,
         "table_cell_parity_ok": len(table_mismatches) == 0,
         "zero_raw_subscripts": len(raw_sub_hits) == 0,
-        "clean_hyperlink_rels_16": clean_rels_ok,
+        "clean_hyperlink_rels_21": clean_rels_ok,
         "zero_bad_flags": len(bad_hits) == 0,
     }
     failed = [k for k, v in checks.items() if not v]

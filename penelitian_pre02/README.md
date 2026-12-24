@@ -4,7 +4,7 @@ File penelitian PRE-02 (tugas besar Manajemen Proyek 2026) — telah diperluas k
 
 | Berkas | Isi |
 | --- | --- |
-| **`paper/Paper_PustakaData_PRE-02.docx`** | **Naskah siap submit Template Jurnal Pustaka Data 2026 (`9 hal.`, 5 persamaan OMML, 5 gambar 300 DPI ≤ 14 cm, 7 tabel, 4 seksi etika, 19 referensi IEEE / 16 DOI aktif).** |
+| **`paper/Paper_PustakaData_PRE-02.docx`** | **Naskah siap submit Template Jurnal Pustaka Data 2026 (5 persamaan OMML, 5 gambar 300 DPI ≤ 14 cm, 7 tabel, 4 seksi etika, 24 referensi IEEE / 21 DOI aktif termasuk 5 karya jurnal Dr. M. Ainul Yaqin).** |
 | `scripts/build_paper_pustakadata.py` | Skrip generator resmi `Paper_PustakaData_PRE-02.docx` dari template 2026 + flowchart `gambar0_alur_penelitian.png`. |
 | `scripts/audit_pustakadata_pre02.py` | Skrip audit kepatuhan 100% terhadap syarat Template Jurnal Pustaka Data 2026. |
 | `paper/Draf_Paper_PRE-02.docx` | Draf awal paper IMRAD (sebelum adaptasi template resmi 2026). |
